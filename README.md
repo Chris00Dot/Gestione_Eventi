@@ -13,7 +13,7 @@ Sviluppiamo il progetto usando Spring Boot, con Spring MVC e Postman per la gest
 * SUDDIVISIONE COMPITI
 *
 
-Siamo partiti dalla modellazione concettuale e fisica del database per il progetto Java, andando ad indicare le classi con gli eventuali attributi e metodi che svolgono determinate azioni, con eventuali sviluppo del codice sull'IDE di Visual Studio Code.
+Siamo partiti dalla modellazione concettuale e fisica del database per il progetto Java, andando ad indicare le classi con gli eventuali attributi e metodi che svolgono determinate azioni, con eventuali sviluppo del codice sull'IDE di Visual Studio Code, per la realizzazione della logica RESTful.
 
 Christian De Nicolo e Mirco Vettoretto si sono dedicati alla documentazione e allo sviluppo dei modelli della Base di Dati con l'appoggio di Vitantonio Paparella e Vincenzo Villino;
 Vitantonio Paparella e Vincenzo Villino si sono dedicati allo sviluppo del codice Spring con l'appoggio di Christian De Nicolo e Mirco Vettoretto.
